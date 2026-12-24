@@ -13,7 +13,7 @@ Wire a stranger and hope for the best? Nobody serious does that with a five-figu
 
 A domain transfer has two halves that cannot happen at the same moment: money moves, and a registrar record changes hands. Escrow sits between them, holding funds until both sides have performed. The seller cannot take your money and vanish; you cannot take the domain and vanish.
 
-The major providers (Escrow.com is the one most brokers reference) also handle the paperwork: transaction terms, fees, the inspection window, and the release conditions.
+Established third-party escrow providers chosen by buyer and seller also handle the paperwork: transaction terms, fees, the inspection window, and the release conditions.
 
 ## The process, step by step
 

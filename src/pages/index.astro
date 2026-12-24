@@ -105,7 +105,7 @@ const posts = (await getCollection('blog'))
               <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mt-0.5 text-teal-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
               </svg>
-              <span>Escrow.com-protected transfer</span>
+              <span>Mutual escrow transfer · Serious offers considered</span>
             </div>
             <div class="flex items-start gap-x-2.5">
               <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 mt-0.5 text-teal-400 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
@@ -812,176 +812,39 @@ const posts = (await getCollection('blog'))
         </div>
         <h2 class="section-header tracking-tighter">Ready to own brainlodestones.com?</h2>
         <p class="mt-4 text-lg text-slate-300">
-          This premium plural domain is available for acquisition. Inquire today for pricing,
-          flexible payment options, and a seamless escrow-protected transfer.
+          This memorable plural .com domain is available as a domain-only sale. Serious offers considered — transfer closes through an escrow provider chosen by buyer and seller.
         </p>
       </div>
 
       <div class="max-w-[620px] mx-auto">
-        <div class="glass rounded-3xl p-8 md:p-10 border border-slate-700">
-          <form id="inquiry-form" class="space-y-5">
-            <!-- Honeypot: humans never see this -->
-            <input
-              type="text"
-              name="website"
-              id="website"
-              tabindex="-1"
-              autocomplete="off"
-              class="hidden"
-              aria-hidden="true"
-            />
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-              <div>
-                <label for="full-name" class="block text-xs font-medium tracking-wider text-slate-400 mb-1.5"
-                  >FULL NAME</label
-                >
-                <input
-                  type="text"
-                  id="full-name"
-                  name="name"
-                  required
-                  autocomplete="name"
-                  class="form-input w-full bg-slate-900 border border-slate-700 rounded-2xl px-5 py-3.5 placeholder:text-slate-500 outline-none transition-colors"
-                />
-              </div>
-              <div>
-                <label for="email" class="block text-xs font-medium tracking-wider text-slate-400 mb-1.5"
-                  >EMAIL ADDRESS</label
-                >
-                <input
-                  type="email"
-                  id="email"
-                  name="email"
-                  required
-                  autocomplete="email"
-                  inputmode="email"
-                  class="form-input w-full bg-slate-900 border border-slate-700 rounded-2xl px-5 py-3.5 placeholder:text-slate-500 outline-none transition-colors"
-                />
-              </div>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-              <div>
-                <label for="phone" class="block text-xs font-medium tracking-wider text-slate-400 mb-1.5"
-                  >PHONE (OPTIONAL)</label
-                >
-                <input
-                  type="tel"
-                  id="phone"
-                  name="phone"
-                  autocomplete="tel"
-                  inputmode="tel"
-                  class="form-input w-full bg-slate-900 border border-slate-700 rounded-2xl px-5 py-3.5 placeholder:text-slate-500 outline-none transition-colors"
-                />
-              </div>
-              <div>
-                <label for="intended-use" class="block text-xs font-medium tracking-wider text-slate-400 mb-1.5"
-                  >INTENDED USE</label
-                >
-                <select
-                  id="intended-use"
-                  name="intendedUse"
-                  required
-                  class="form-input w-full bg-slate-900 border border-slate-700 rounded-2xl px-5 py-3.5 text-white outline-none transition-colors"
-                >
-                  <option value="">Select category...</option>
-                  <option value="Multi-Site TMS Clinic Network"
-                    >Multi-Site TMS / Mental Health Clinic Network</option
-                  >
-                  <option value="Neurotechnology Platform or Device Company"
-                    >Neurotechnology Platform or Device Company</option
-                  >
-                  <option value="Integrated Brain Health / Digital Platform"
-                    >Integrated Brain Health or Digital Platform</option
-                  >
-                  <option value="Research Consortium or Foundation"
-                    >Research Consortium or Foundation</option
-                  >
-                  <option value="Investment / Domain Portfolio"
-                    >Investment or Domain Portfolio</option
-                  >
-                  <option value="Other">Other / Not Disclosed</option>
-                </select>
-              </div>
-            </div>
-
-            <div>
-              <label for="message" class="block text-xs font-medium tracking-wider text-slate-400 mb-1.5"
-                >MESSAGE OR QUESTIONS</label
-              >
-              <textarea
-                id="message"
-                name="message"
-                rows="3"
-                placeholder="Tell us about your vision for brainlodestones.com..."
-                class="form-input w-full resize-y bg-slate-900 border border-slate-700 rounded-3xl px-5 py-4 placeholder:text-slate-500 outline-none transition-colors"
-              ></textarea>
-            </div>
-
-            <p
-              id="form-error"
-              class="hidden rounded-2xl border border-rose-400/30 bg-rose-400/10 px-4 py-3 text-sm text-rose-200"
-              role="alert"
-            >
+        <div class="glass rounded-3xl p-8 md:p-10 border border-slate-700 space-y-6 text-center">
+          <div class="space-y-2">
+            <p class="text-xs font-extrabold uppercase tracking-[2.4px] text-teal-400">Domain For Sale · Serious Offers Considered</p>
+            <h3 class="font-display text-2xl sm:text-3xl text-white">Submit an offer directly by email</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Send your offer (USD) and intended use directly to <span class="font-mono text-teal-300">sales@desertrich.com</span>. No forms or account data are collected on this site.
             </p>
-
+          </div>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a
+              href="mailto:sales@desertrich.com?subject=Offer%3A%20brainlodestones.com"
+              class="w-full sm:w-auto min-h-[52px] px-8 py-4 bg-gradient-to-r from-teal-400 to-cyan-500 text-slate-950 font-extrabold rounded-2xl hover:brightness-110 transition-all shadow-[0_0_40px_rgba(20,184,166,0.2)] inline-flex items-center justify-center gap-2"
+            >
+              <span>Email an Offer</span>
+            </a>
             <button
-              type="submit"
-              class="w-full mt-2 min-h-[52px] flex items-center justify-center gap-x-3 bg-white hover:bg-slate-100 active:bg-slate-200 transition-all text-slate-900 font-semibold text-base py-4 rounded-3xl shadow-inner disabled:opacity-60"
+              type="button"
+              id="copy-sales-email"
+              class="w-full sm:w-auto min-h-[52px] px-6 py-4 border border-slate-600 rounded-2xl text-sm font-semibold text-slate-200 hover:border-teal-400/60 hover:text-white transition-colors"
             >
-              <span>Submit Inquiry</span>
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="w-5 h-5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  stroke-width="2"
-                  d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"
-                />
-              </svg>
-            </button>
-
-            <p class="text-center text-[10px] text-slate-400 pt-1">
-              Your information is kept strictly confidential. We respond within 24 hours.
-            </p>
-          </form>
-
-          <!-- Success State -->
-          <div id="form-success" class="hidden text-center py-8">
-            <div
-              class="mx-auto w-16 h-16 rounded-full bg-teal-400/10 flex items-center justify-center mb-6"
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                class="w-8 h-8 text-teal-400"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
-              </svg>
-            </div>
-            <h3 class="font-semibold text-2xl tracking-tight">
-              Thank you. Your inquiry has been received.
-            </h3>
-            <p class="mt-3 text-slate-300 max-w-xs mx-auto">
-              A member of our acquisitions team will contact you within 24 hours to discuss
-              next steps, pricing, and secure transfer options.
-            </p>
-
-            <button
-              id="reset-form-btn"
-              class="mt-8 text-sm font-medium text-teal-400 hover:text-teal-300 underline underline-offset-4"
-            >
-              Submit another inquiry
+              Copy sales@desertrich.com
             </button>
           </div>
+          <p class="text-xs text-slate-400">
+            Domain-only sale · Transfer closes through an escrow provider chosen by buyer and seller.
+          </p>
         </div>
+      </div>
 
         <div class="text-center mt-6 text-xs text-slate-400 flex items-center justify-center gap-x-2">
           <svg
@@ -1026,67 +889,13 @@ const posts = (await getCollection('blog'))
   <Footer />
 
   <script>
-  const form = document.getElementById('inquiry-form') as HTMLFormElement | null;
-  const successMsg = document.getElementById('form-success');
-  const resetBtn = document.getElementById('reset-form-btn');
-  const errorEl = document.getElementById('form-error');
-  const honeypot = document.getElementById('website') as HTMLInputElement | null;
-  const submitBtn = form?.querySelector<HTMLButtonElement>('button[type="submit"]') ?? null;
-  const originalButtonHtml = submitBtn?.innerHTML ?? 'Submit Inquiry';
-
-  const field = (id: string) => document.getElementById(id);
-
-  const setIdle = (busy: boolean) => {
-    if (!submitBtn) return;
-    submitBtn.disabled = busy;
-    submitBtn.innerHTML = busy ? 'Sending…' : originalButtonHtml;
-  };
-
-  form?.addEventListener('submit', async (event) => {
-    event.preventDefault();
-    if (!form) return;
-    errorEl?.classList.add('hidden');
-    setIdle(true);
-
-    try {
-      const response = await fetch('/api/inquiry', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          source: 'form',
-          name: (field('full-name') as HTMLInputElement | null)?.value ?? '',
-          email: (field('email') as HTMLInputElement | null)?.value ?? '',
-          phone: (field('phone') as HTMLInputElement | null)?.value ?? '',
-          intendedUse: (field('intended-use') as HTMLSelectElement | null)?.value ?? '',
-          message: (field('message') as HTMLTextAreaElement | null)?.value ?? '',
-          website: honeypot?.value ?? '',
-        }),
-      });
-
-      if (!response.ok) throw new Error(`request failed: ${response.status}`);
-
-      form.style.display = 'none';
-      successMsg?.classList.remove('hidden');
-      successMsg?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    } catch {
-      if (errorEl) {
-        errorEl.innerHTML =
-          'We could not send that just now. Please email ' +
-          '<a class="underline underline-offset-4" href="mailto:sales@desertrich.com?subject=Domain%20inquiry%3A%20brainlodestones.com">sales@desertrich.com</a> ' +
-          'and we will reply within 24 hours.';
-        errorEl.classList.remove('hidden');
-      }
-      setIdle(false);
-    }
-  });
-
-  resetBtn?.addEventListener('click', () => {
-    if (!form) return;
-    successMsg?.classList.add('hidden');
-    form.style.display = 'block';
-    form.reset();
-    setIdle(false);
-    (field('full-name') as HTMLInputElement | null)?.focus();
-  });
-</script>
+    const copyBtn = document.getElementById('copy-sales-email');
+    copyBtn?.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('sales@desertrich.com');
+        copyBtn.textContent = 'Copied sales@desertrich.com';
+        setTimeout(() => { copyBtn.textContent = 'Copy sales@desertrich.com'; }, 2500);
+      } catch {}
+    });
+  </script>
 </BaseLayout>

@@ -13,12 +13,12 @@ export const FAQS: Faq[] = [
   {
     question: 'How does buying a premium domain work?',
     answer:
-      'We agree on terms, you place funds with an escrow service such as Escrow.com, you approve the transfer, the domain moves into your registrar account, and the seller is released. Most transfers complete within a few business days of cleared funds.',
+      'We agree on terms, you place funds with an escrow provider chosen by buyer and seller, you approve the transfer, the domain moves into your registrar account, and the seller is released. Most transfers complete within a few business days of cleared funds.',
   },
   {
-    question: 'Can I pay in installments or structure the deal differently?',
+    question: 'How do I submit an offer on brainlodestones.com?',
     answer:
-      'Flexible terms are available for qualified buyers, including staged payments arranged through escrow. Describe your preferred structure in your inquiry and we will confirm what is possible.',
+      'Email your offer directly to sales@desertrich.com with your proposed amount and timeline. Serious offers considered; domain-only sale closing in full through an escrow provider chosen by buyer and seller.',
   },
   {
     question: 'What is included with the domain?',
